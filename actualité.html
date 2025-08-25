@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Panier</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            color: #2e7d32;
+        }
+
+        .panier {
+            max-width: 500px;
+            margin: 20px 10px;
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 5px 10px;
+            border: none;
+            background-color: green;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button.supprimer {
+            background-color: red;
+        }
+
+
+        .article {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .total {
+            text-align: right;
+            font-weight: bold;
+            padding-top: 10px;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .logo {
+            text-align: left;
+        }
+
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Structure générale : tout l'écran */
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Contenu principal prend toute la hauteur restante */
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: space-between;
+            /* aligne les sections sur une ligne */
+            align-items: flex-start;
+            /* aligne en haut */
+            padding: 20px;
+            gap: 20px;
+        }
+
+        /* Chaque section panier prend un espace */
+        
+
+        /* Footer toujours en bas */
+        footer {
+            margin-top: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/agro.png" alt="" width="5%" height="3%">
+
+        </div>
+
+        <nav>
+            <a href="index.html">À propos</a>
+            <a href="service.html">Produits</a>
+            <a href="actualité.html">Commander</a>
+            <a href="contact.html">Contact</a>
+            <a href="galerie.html">Galerie</a>
+
+        </nav>
+    </header>
+    <main>
+        <div class="panier">
+            <h2>Mon Panier</h2>
+            <h2>LEGUMES</h2>
+
+            <div class="article">
+                <span>Tomates Bio (1kg)</span>
+                <span>1000 F</span>
+            </div>
+
+            <div class="article">
+                <span>Oignons (1kg)</span>
+                <span>750 F</span>
+            </div>
+
+            <div class="article">
+                <span>Carottes (1kg)</span>
+                <span>800 F</span>
+            </div>
+            <div class="article">
+                <span>Pommes de terre (1kg)</span>
+                <span>900 F</span>
+            </div>
+            <div class="article">
+                <span>Choux (1kg)</span>
+                <span>600 F</span>
+            </div>
+            <div class="article">
+                <span>Piments (1kg)</span>
+                <span>400 F</span>
+            </div>
+            <div class="article">
+                <span>Bissap (feuilles) (1kg)</span>
+                <span>300 F</span>
+            </div>
+            <div class="article">
+                <span>Gombo (1kg)</span>
+                <span>600 F</span>
+            </div>
+            <div class="article">
+                <span> Poivrons (1kg)</span>
+                <span>1000 F</span>
+            </div>
+            <div class="article">
+                <span> Concombres (1kg)</span>
+                <span>700 F</span>
+            </div>
+            <div class="article">
+                <span> Manioc(1kg)</span>
+                <span>500 F</span>
+            </div>
+            <div class="article">
+                <span> Aubergines (1kg)</span>
+                <span>600 F</span>
+            </div>
+
+            <div class="total">
+                Total : 8150 F
+            </div>
+        </div>
+        <div class="panier">
+            <h2>FRUITS</h2>
+            <div class="article">
+                <span>Pommes (1kg)</span>
+                <span>1750 F</span>
+            </div>
+
+            <div class="article">
+                <span>orange(1kg)</span>
+                <span>1930 F</span>
+            </div>
+            <div class="article">
+                <span>citron vert (1kg)</span>
+                <span>1930 F</span>
+            </div>
+            <div class="article">
+                <span>Mandarines (1kg)</span>
+                <span>1990 F</span>
+            </div>
+
+            <div class="total">
+                Total : 8590 F
+            </div>
+        </div>
+        <div class="panier">
+            <h2>Catalogue</h2>
+            <div class="article">
+                <span>BANANE (1kg) - 990 F</span>
+                <button onclick="ajouterArticle('BANANE (1kg)', 990)">Ajouter</button>
+            </div>
+
+            <div class="article">
+                <span>Pommes (1kg) - 1750 F</span>
+                <button onclick="ajouterArticle('Pommes(1kg)', 1750)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span>orange (1kg) - 1950 F</span>
+                <button onclick="ajouterArticle('orange(1kg)', 1750)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span> citron vert (1kg) - 1950 F</span>
+                <button onclick="ajouterArticle('citron verts(1kg)', 1950)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span> Mandarines (1kg) - 1950 F</span>
+                <button onclick="ajouterArticle('Mandarines (1kg)', 1950)">Ajouter</button>
+            </div>
+
+            <div class="article">
+                <span>Tomates Bio (1kg) - 1000 F</span>
+                <button onclick="ajouterArticle('Tomates Bio (1kg)', 1000)">Ajouter</button>
+            </div>
+
+            <div class="article">
+                <span> Oignons (1kg) - 750 F</span>
+                <button onclick="ajouterArticle('Oignons(1kg)', 750)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span> Pommes de terre (1kg) - 900 F</span>
+                <button onclick="ajouterArticle('Pommes de terre (1kg)', 900)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span> Choux (1kg) - 600 F</span>
+                <button onclick="ajouterArticle(' Choux(1kg)', 600)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span> Piments (1kg) - 400 F</span>
+                <button onclick="ajouterArticle(' Piments(1kg)', 400)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span>Bissap (feuilles) (1kg) - 300 F</span>
+                <button onclick="ajouterArticle('Bissap (feuilles) (1kg)', 300)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span>Gombo (1kg) - 600 F</span>
+                <button onclick="ajouterArticle(' Gombo(1kg)', 600)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span>Poivrons (1kg) - 1000 F</span>
+                <button onclick="ajouterArticle(' Poivrons(1kg)', 1000)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span>Concombres (1kg) - 700 F</span>
+                <button onclick="ajouterArticle('Concombres(1kg)', 700)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span>Manioc(1kg) - 500 F</span>
+                <button onclick="ajouterArticle(' Manioc(1kg)', 500)">Ajouter</button>
+            </div>
+            <div class="article">
+                <span>Aubergines (1kg) - 600 F</span>
+                <button onclick="ajouterArticle('Aubergines (1kg)', 600)">Ajouter</button>
+            </div>
+        </div>
+        </div>
+
+        <div class="panier">
+            <h2>PANIER</h2>
+            <div id="contenu-panier"></div>
+            <div class="total" id="total">Total : 0 F</div>
+        </div>
+    </main>
+    <script>
+        let panier = [];
+
+        function ajouterArticle(nom, prix) {
+            panier.push({ nom, prix });
+            afficherPanier();
+        }
+
+        function supprimerArticle(index) {
+            panier.splice(index, 1);
+            afficherPanier();
+        }
+        function validerPanier() {
+            const listeArticles = document.getElementById("liste-articles").children;
+            const total = document.getElementById("total").innerText;
+
+            if (listeArticles.length === 0) {
+                alert("Votre panier est vide !");
+                return;
+            }
+
+            // Exemple : affichage d’un message de confirmation
+            alert("Merci pour votre commande !\n" + total);
+
+            // Ensuite tu peux vider le panier
+            document.getElementById("liste-articles").innerHTML = "";
+            document.getElementById("total").innerText = "Total : 0 F";
+        }
+
+
+        function afficherPanier() {
+            const contenu = document.getElementById("contenu-panier");
+            const totalElem = document.getElementById("total");
+            contenu.innerHTML = "";
+
+            let total = 0;
+
+            panier.forEach((article, index) => {
+                total += article.prix;
+                const ligne = document.createElement("div");
+                ligne.className = "article";
+                ligne.innerHTML = `
+          <span>${article.nom} - ${article.prix} F</span>
+          <button class="supprimer" onclick="supprimerArticle(${index})">Supprimer</button>
+                    <button class="valider" onclick="valideArticle(${index})">valider</button>
+
+        `;
+                contenu.appendChild(ligne);
+            });
+
+            totalElem.innerText = "Total : " + total + " F";
+        }
+
+    </script>
+
+
+    <div class="banner">
+        <h2 style="text-align: center;">L’agriculture bio connectée à l’ère numérique</h2>
+        <p style="text-align: center;">Encourageons la production locale et durable avec le numérique</p>
+    </div>
+    <footer>
+        <h2>Nous contacter</h2>
+        <a href="mailto:fatimakane796@gmail.com">BichriAgro@gmail.com</a>
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <p>Email : BichriAgro@gmail.com</p>
+            <p>Téléphone : +221 7x xxx xx x5</p>
+            <p>Facebook | WhatsApp</p>
+            <p>&copy; 2025 BichriAgro - Tous droits réservés.</p>
+
+        </section>
+    </footer>
+
+
+
+
+</body>
+
+</html>

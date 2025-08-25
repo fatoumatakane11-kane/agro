@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <style>
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+
+
+
+        h1 {
+            text-align: center;
+            text-decoration: none;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+        }
+
+        /* Submit button */
+
+
+        .submit-btn {
+
+            width: 100%;
+
+            padding: 12px;
+
+
+
+            color: white;
+
+            font-size: 1em;
+
+            border: none;
+
+            border-radius: 5px;
+
+            cursor: pointer;
+
+            transition: background-color 0.3s;
+        }
+
+
+        .btn-envoyer {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #resultat {
+            margin-top: 20px;
+            background-color: #ffffff33;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        #confirmation {
+            margin-top: 10px;
+            font-weight: bold;
+            color: lightgreen;
+        }
+
+        input,
+        textarea {
+            width: 250px;
+            padding: 5px;
+
+        }
+
+
+
+
+
+        /* Responsive adjustments */
+
+
+
+
+        .submit-btn {
+
+            font-size: 0em;
+
+        }
+
+        label {
+            display: inline-block;
+            vertical-align: top;
+            margin-right: 10px;
+            margin-bottom: 5px;
+        }
+
+        input [type="checkbox"] {
+            margin-right: 5px;
+        }
+
+
+
+
+
+        h2 {
+            text-align: center;
+            color: #2e7d32;
+
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .logo {
+            text-align: left;
+        }
+
+
+
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+
+</head>
+</head>
+
+<style>
+    /* Bloc du formulaire */
+    .formulaire {
+        max-width: 500px;
+        margin: 40px auto;
+        background: #fff;
+        padding: 20px 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .formulaire h2 {
+        text-align: center;
+        color: #2e7d32;
+        margin-bottom: 20px;
+    }
+
+    /* Chaque champ du formulaire */
+    .formulaire .form-group {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+    }
+
+    .formulaire label {
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .formulaire input,
+    .formulaire textarea {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .formulaire textarea {
+        resize: none;
+        height: 100px;
+    }
+
+    /* Bouton */
+    .formulaire button {
+        width: 100%;
+        padding: 12px;
+        background-color: #2e7d32;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+    .formulaire button:hover {
+        background-color: #1b5e20;
+    }
+</style>
+<body>
+ <header>
+        <div class="logo">
+            <img src="images/agro.png" alt="" width="5%" height="3%">
+
+        </div>
+
+       <nav>
+            <a href="index.html">À propos</a>
+            <a href="service.html">Produits</a>
+            <a href="actualité.html">Commander</a>
+            <a href="contact.html">Contact</a>
+            <a href="galerie.html">Galerie</a>
+
+        </nav>
+    </header>
+<!-- Formulaire de contact -->
+<section class="formulaire">
+    <h2>Formulaire de Contact</h2>
+    <form>
+        <div class="form-group">
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" placeholder="Votre adresse email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="tel">Téléphone :</label>
+            <input type="tel" id="tel" name="tel" placeholder="Votre numéro de téléphone">
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" placeholder="Votre message..."></textarea>
+        </div>
+
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+
+    <footer>
+        <h2>Nous contacter</h2>
+        <a href="mailto:fatimakane796@gmail.com">BichriAgro@gmail.com</a>
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <p>Email : BichriAgro@gmail.com </p>
+            <p>Téléphone : +221 75 527 46 65</p>
+            <p>Facebook | WhatsApp</p>
+            <p>&copy; 2025 BichriAgro - Tous droits réservés.</p>
+
+        </section>
+    </footer>
+
+
+    
+
+    </body>
+
+</html>

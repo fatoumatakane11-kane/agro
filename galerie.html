@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page galerie</title>
+</head>
+
+<body>
+    <style>
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .img {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+
+        h1 {
+            text-align: center;
+            text-decoration: none;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+        }
+
+
+
+        h2 {
+            text-align: center;
+            color: #2e7d32;
+
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        .logo {
+            text-align: left;
+        }
+
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .org {
+            margin: 40px;
+        }
+
+        .img {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            /* supprime les points */
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav li {
+            display: inline;
+        }
+
+        nav a {
+            color: white;
+            /* texte en blanc */
+            text-decoration: none;
+            /* supprime le soulignement */
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #c8e6c9;
+            /* couleur vert clair au survol (optionnel) */
+        }
+
+        /* Style des images de la galerie */
+        .img img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            /* recadre l’image sans déformation */
+            border-radius: 10px;
+            /* coins arrondis */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Effet au passage de la souris */
+        .img img:hover {
+            transform: scale(1.1);
+            /* zoom à 110% */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            /* ombre élégante */
+            cursor: pointer;
+            /* change le curseur */
+        }
+    </style>
+
+    <header>
+        <div class="logo">
+            <img src="images/agro.png" alt="" width="5%" height="3%">
+
+        </div>
+
+        <nav>
+            <a href="index.html">À propos</a>
+            <a href="service.html">Produits</a>
+            <a href="actualité.html">Commander</a>
+            <a href="contact.html">Contact</a>
+            <a href="galerie.html">Galerie</a>
+
+        </nav>
+    </header>
+    <div class="org">
+        <p>Dans cette espace, nous partageons des moments authentiques de la vie á la ferme BichriAgro:nos champs en
+            pleine
+            croissance, nos récoltes du jour, nos produits naturels, et les sourires qui cultivent la terre avec
+            passion.
+        </p>
+
+
+
+
+
+        <section>
+            <div class="img">
+
+                <div class="img">
+                    <div class="img1">
+                        <img src="images/orange.jpg" alt="" width="250">
+                        <p>orange bio</p>
+                    </div>
+                    <div class="img1">
+                        <img src="images/pas.png" alt="" width="250">
+                        <p>pasthéque bio</p>
+                    </div>
+
+                    <div class="img2">
+                        <img src="images/image9.jpg" alt="" width="220">
+                        <p>Oignons bio</p>
+                    </div>
+
+                    <div class="img3">
+                        <img src="images/pu.png" alt="" width="240">
+                        <p>Pument bio</p>
+                    </div>
+
+                    <div class="img4">
+                        <img src="images/pa.png" alt="" width="150">
+                        <p>panier</p>
+                    </div>
+
+                    <div class="img5">
+                        <img src="images/img5.png" alt="" width="110">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img5">
+                        <img src="images/image8.jpg" alt="" width="110">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img5">
+                        <img src="images/image7.jpg" alt="" width="110">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img5">
+                        <img src="images/image5.jpg" alt="" width="110">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img5">
+                        <img src="images/image15.jpg" alt="" width="110">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img5">
+                        <img src="images/ca.png" alt="" width="300">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img5">
+                        <img src="images/image10.jpg" alt="" width="110">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img5">
+                        <img src="images/image12.jpeg" alt="" width="110">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img5">
+                        <img src="images/image0.jpeg" alt="" width="110">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img5">
+                        <img src="images/image.png" alt="" width="110">
+                        <p>tout est bio</p>
+                    </div>
+                    <div class="img1">
+                        <img src="images/image14.jpg" alt="" width="250">
+                        <p>corotte bio</p>
+                    </div>
+                </div>
+        </section>
+
+
+
+
+
+
+
+
+
+        <script>
+            let index = 0;
+            let slides = document.getElementsByClassName("slide");
+
+            function showSlide() {
+                for (let i = 0; i < slides.length; i++) {
+                    slides[i].style.display = "none";
+                }
+                index++;
+                if (index > slides.length) { index = 1; }
+                slides[index - 1].style.display = "block";
+                setTimeout(showSlide, 3000); // change toutes les 3 secondes
+            }
+
+            window.onload = showSlide;
+        </script>
+        <footer>
+            <h2>Nous contacter</h2>
+            <a href="fatimakane796@gmail.com">BichriAgro@gmail.com</a>
+            <h2>Contact</h2>
+            <p>Email : contact@bichriagro.com</p>
+            <p>Téléphone : +221 7x xxx xx x5</p>
+            <p>Facebook | WhatsApp</p>
+            <p>&copy; 2025 BichriAgro - Tous droits réservés.</p>
+
+
+        </footer>
+
+</body>
+
+</html>
